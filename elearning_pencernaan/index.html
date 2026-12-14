@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>E-Learning Matematika: Persamaan Linear Satu Variabel</title>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header><div class="in">
+  <h1>🧮 Persamaan Linear Satu Variabel</h1>
+  <p>Belajar mandiri dengan latihan dan kuis otomatis</p>
+  <div class="bar" role="progressbar" aria-label="Progres belajar" aria-valuemin="0" aria-valuemax="100"><i id="prog"></i></div>
+</div></header>
+<nav role="tablist" id="tabs"></nav>
+<main>
+
+<section id="s0">
+  <h2>Mengapa materi ini perlu dipelajari?</h2>
+  <div class="card">
+    <strong>Permasalahan pembelajaran</strong>
+    <ul class="obj">
+      <li>Banyak siswa menghafal langkah "pindah ruas" tanpa memahami alasannya, sehingga mudah salah tanda (+ dan −).</li>
+      <li>Siswa kesulitan mengubah soal cerita menjadi model matematika, meskipun mampu menghitung bentuk persamaan yang sudah jadi.</li>
+      <li>Latihan di buku teks tidak memberi umpan balik langsung, sehingga siswa tidak tahu letak kesalahannya.</li>
+    </ul>
+    <strong>Solusi</strong>
+    <p>Produk e-learning ini menjelaskan konsep secara bertahap dengan sifat kesetaraan, menyediakan soal cerita bermodel, serta latihan dan kuis dengan umpan balik otomatis. Siswa dapat belajar mandiri, di sekolah maupun di rumah.</p>
+    <strong>Sasaran:</strong> siswa SMP/MTs kelas VII (Fase D), mata pelajaran Matematika.
+  </div>
+  <div class="card">
+    <strong>Tujuan pembelajaran</strong>
+    <ul class="obj">
+      <li>Mengenali variabel dan persamaan linear satu variabel.</li>
+      <li>Menggunakan sifat kesetaraan untuk menyelesaikan persamaan.</li>
+      <li>Menentukan penyelesaian PLSV dan memeriksa kebenarannya.</li>
+      <li>Mengubah soal cerita menjadi model PLSV, lalu menyelesaikannya.</li>
+    </ul>
+    <strong>Alur belajar:</strong> Materi → Studi kasus → Latihan → Kuis.
+    <div class="row"><button class="btn" onclick="go(1)">Mulai belajar</button></div>
+  </div>
+</section>
+
+<section id="s1">
+  <h2>Materi: dari konsep sampai penerapan</h2>
+  <p>Pilih konsep untuk membaca penjelasannya. Urutannya dari dasar sampai penerapan, jadi baca dari kiri ke kanan.</p>
+  <div class="flow" id="flow"></div>
+  <div class="card detail" id="detail" aria-live="polite"></div>
+  <div class="card">
+    <strong>Dua kesalahan yang sering terjadi</strong>
+    <p><b>1. Salah tanda saat memindahkan suku.</b> Pada x + 5 = 12, kurangi kedua ruas dengan 5 sehingga x = 12 − 5. Suku yang pindah ruas berubah tanda.<br>
+    <b>2. Hanya membagi satu ruas.</b> Pada 3x = 15, kedua ruas harus dibagi 3, sehingga x = 5.</p>
+    <p><b>Cara memeriksa:</b> masukkan hasil ke persamaan awal. Jika kedua ruas bernilai sama, jawabanmu benar.</p>
+  </div>
+  <div class="row"><button class="btn" onclick="go(2)">Lanjut ke studi kasus</button></div>
+</section>
+
+<section id="s2">
+  <h2>Studi kasus: soal cerita sehari-hari</h2>
+  <p>Baca tiap situasi, pilih model matematika yang tepat beserta penyelesaiannya, lalu lihat alasannya.</p>
+  <div class="card" id="kasus"></div>
+  <div class="row"><button class="btn" onclick="go(3)">Lanjut ke latihan</button></div>
+</section>
+
+<section id="s3">
+  <h2>Latihan: pasangkan persamaan dan penyelesaiannya</h2>
+  <div class="card" id="match"></div>
+  <div class="row">
+    <button class="btn" onclick="checkMatch()">Periksa jawaban</button>
+    <button class="btn alt" onclick="renderMatch()">Ulangi</button>
+  </div>
+  <p id="matchFb" class="fb" style="display:none" aria-live="polite"></p>
+  <div class="row"><button class="btn" onclick="go(4)">Lanjut ke kuis</button></div>
+</section>
+
+<section id="s4">
+  <h2>Kuis</h2>
+  <div class="card" id="quiz"></div>
+</section>
+
+<section id="s5">
+  <h2>Tentang produk ini</h2>
+  <div class="card"><strong>Fungsi</strong>
+    <p>Membantu siswa memahami dan menyelesaikan persamaan linear satu variabel secara mandiri melalui materi bertahap, soal cerita, latihan, dan kuis dengan umpan balik langsung.</p></div>
+  <div class="card"><strong>Cara menggunakan</strong>
+    <ul class="obj"><li>Baca masalah dan tujuan pada tab Masalah.</li><li>Buka tiap konsep pada tab Materi.</li><li>Pilih model yang tepat pada Studi kasus.</li><li>Pasangkan persamaan dan penyelesaiannya pada Latihan.</li><li>Kerjakan Kuis, lalu ulangi bagian yang masih salah.</li></ul></div>
+  <div class="card"><strong>Keunggulan</strong>
+    <ul class="obj"><li>Dapat diakses lewat tautan dari HP atau komputer tanpa instalasi.</li><li>Umpan balik menjelaskan alasan jawaban, bukan hanya benar atau salah.</li><li>Menghubungkan persamaan dengan soal cerita sehari-hari.</li><li>Siswa belajar sesuai kecepatan masing-masing.</li></ul></div>
+</section>
+
+</main>
+<script src="js/script.js"></script>
+</body>
+</html>
